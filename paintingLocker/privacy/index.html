@@ -4,22 +4,30 @@
 <body><main>
 <a class="back" href="../">&larr; Back to paintingLocker</a>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 20 November 2026</p>
-<p>This policy explains how paintingLocker handles your information. The short version: your collection never leaves your iPhone, and the developer of paintingLocker never sees it. Only anonymous subscription information is shared with Apple and RevenueCat to manage Pro.</p>
+<p class="meta">Last updated: 30 November 2026</p>
+<p>This policy explains how paintingLocker handles your information. The short version: your collection never leaves your iPhone, and the developer of paintingLocker never sees it. Anonymous subscription information is shared with Apple and RevenueCat to manage Pro, and anonymous crash reports and usage statistics are sent to Sentry and PostHog; you can turn the latter off in Settings.</p>
 <h2>What the app stores</h2>
 <p>paintingLocker is a catalogue for your painting collection and wishlist. Depending on what you choose to add, it can hold paintings and their details, artists, photos, documents (for example certificates of authenticity, appraisals and valuations, invoices, insurance policies, condition and conservation reports, and correspondence), values and value history, provenance, exhibitions, collections, contacts such as galleries and dealers, and insurance policy details.</p>
 <h2>Where your data lives</h2>
 <p>All of this data is stored only on your device, inside the app's sandbox. There is no account and there is no server. The developer of paintingLocker cannot see, access or recover your data. Photo straightening and colour-palette extraction happen on your device.</p>
 <h2>What the developer collects</h2>
-<p>Nothing about your collection or you. The developer of paintingLocker does not receive your paintings, photos, documents, values, contacts or insurance details. Specifically:</p>
+<p>Nothing about your collection or you. The developer of paintingLocker does not receive your paintings, photos, documents, values, contacts or insurance details. The app does send anonymous crash reports and anonymous usage statistics, described in the next section. Specifically:</p>
 <ul>
-<li>no analytics</li>
 <li>no ads</li>
-<li>no tracking</li>
-<li>no third-party SDKs for analytics, advertising or tracking (the only third-party SDK is RevenueCat, for subscriptions, described below)</li>
-<li>no crash reporting service</li>
+<li>no tracking across apps or websites, and the app does not use the IDFA</li>
+<li>no accounts, names or email addresses</li>
+<li>no content from your collection is ever sent</li>
 </ul>
 <p>If you have opted in to share diagnostics with app developers in iOS settings, Apple controls that data and its handling. The developer of paintingLocker does not run a service for it.</p>
+<h2>Anonymous diagnostics and usage statistics</h2>
+<p>To find and fix bugs and to understand which features are used, paintingLocker uses two third-party services. Both are used anonymously and are not linked to your identity. All Locker apps from the same developer share one Sentry project and one PostHog project, so reports from different Locker apps are stored together and told apart only by an app name label:</p>
+<ul>
+<li><strong>Sentry</strong> (Functional Software, Inc., EU data region, <a href="https://sentry.io/privacy/">privacy policy</a>) receives anonymous crash and error reports.</li>
+<li><strong>PostHog</strong> (PostHog, Inc., EU cloud, <a href="https://posthog.com/privacy">privacy policy</a>) receives anonymous usage events, such as that the app was opened or which main screen was viewed.</li>
+</ul>
+<p>What is sent: device model, operating system version, app version, crash stack traces and technical error details, an anonymous random install ID generated on your device, the approximate country derived from your IP address (the IP address itself is not stored as part of your profile), and which screens and features are used (for example "a main tab opened", "an item added", "paywall shown", "purchase started or completed"). No user profile is created.</p>
+<p>What is never sent: anything you enter or store in the app, including item details, names, values, prices, notes, photos, documents and insurance details. Screenshots and screen recordings are not collected. This data is not used for advertising and is not shared for tracking.</p>
+<p><strong>Opt out:</strong> you can switch this off at any time in Settings with "Share anonymous diagnostics". When it is off, the app sends no crash reports and no usage events.</p>
 <h2>Device permissions</h2>
 <ul>
 <li><strong>Camera and photo library:</strong> used only to add photos or scans that you choose. They stay on your device.</li>
@@ -36,7 +44,7 @@
 <li>purchase and transaction information from the App Store (product, price, currency, dates, trial and renewal status)</li>
 <li>basic device and app information (device model, OS version, app version, locale/country, and IP address as part of normal network requests)</li>
 </ul>
-<p>This data is used only to unlock Pro, to restore purchases, and for aggregate subscription analytics, for example trial conversion rates. It is not used for advertising, there is no tracking across apps, and the app does not use the IDFA. Your collection data is never sent to RevenueCat, and the paywall does not report views or taps to anyone.</p>
+<p>This data is used only to unlock Pro, to restore purchases, and for aggregate subscription analytics, for example trial conversion rates. It is not used for advertising, there is no tracking across apps, and the app does not use the IDFA. Your collection data is never sent to RevenueCat. Whether the paywall was shown or a purchase was started is reported only as an anonymous usage event, as described above.</p>
 <p>The free version includes 1 painting, 1 photo, 1 document of each type, 1 insurance policy and 1 collection.</p>
 <h2>Children</h2>
 <p>paintingLocker is not directed at children under 13.</p>
